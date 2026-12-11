@@ -1,9 +1,0 @@
-public static String solve(int s, int c){
-        int diff=c-s;
-        int block = diff/10;
-        int pos=diff%10;
-        char letter = (char)('a'+block);
-        if(pos>=5){
-            letter=Character.toUpperCase(letter);}
-        return String.valueOf(letter);
-    }
